@@ -64,25 +64,42 @@ Falls die Zelle exakt drei Nachbarn hat, wird eine neue Zelle erstellt.
  
 ## updateCells()
 updateCells aktualisiert die aktuelle Zahle mit der updateState()-Funktion.
- 
 
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/n.png)
+ 
+## Random()
+
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/o.png)
+
+In der Funktion kann bei new Random() ein Seed mitgegeben werden, welcher dazu führt, dass eine Pseudo-Random Zahl erzeugt wird, welche basierend auf eine Formel, welche den Seed beinhaltet. Daher kommt es beim gleichen Seed immer auf das gleiche Resultat. Wenn kein Seed als Parameter mitgegeben wird, wird die aktuelle Zeit verwendet.
 
 # Cell
 ## updateState()
 Die updateState() Funktion dient dazu, den vorherigen Zustand und den neuen Zustand zu setzten, sowie das Alter der Zelle zu kalkulieren.
+
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/p.png)
  
 Import Funktion
 Die Import-Funktion dient dazu, Dateien mit den Seeds in die Applikation zu importieren. Die zu importierende Datei ist die, welche in der Export-Funktion exportiert wird und besteht aus 1er und 0er, die den Zustand der jeweiligen Zelle definieren. Diese sind nach den Reihen und Tabellen des zweidimensionalen Arrays der Zelle angeordnet
  
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/q.png)
+
 In der Import-Funktion definiert einen neuen BufferedReader welcher auf den FileInputStream zugreift, welcher auf das File referenziert. Anschliessend wird der String «line» initialisiert, welcher dazu verwendet wird, durch die einzelnen Linien des ausgelesenen Files durchzugehen. Der while Loop wird so lange durchgeführt, bis keine neue Linie mehr im File vorhanden ist.
  
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/r.png)
+
 Danach wird ein for-Loop verwendet, um den Zustand der Zellen entsprechend den Daten des Files zu setzen. Dabei ist eine «1» true, also eine lebende Zelle, während «0» den Wert false besitzt und demnach eine tote/nicht lebende Zelle ist. Der Zustand wird durch die updateState()-Funktion aktualisiert.
+
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/s.png)
 
 
 # Export Funktion
 In der Export-Funktion wird zuerst ein StringBuilder initialisiert und mit einem for-Loop  wird dann jede Zelle durchgegangen, um den Wert davon in den StringBuilder zu schreiben. Damit der Boolean als 1 oder 0, wird das «?1:0» verwendet.
 Das \n im String dient dazu, dass neue Linien geschrieben werden.
+
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/t.png)
  
-Anschliessend wird ein BufferedWriter mit einem FileWriter verwendet, um den String als neues File zu schreiben. Dabei wird zuerst das neue File «C:/tmp/conway_export.txt» erstellt, dann der Stringbuilder zu einem String konvertiert und den String dann in das File geschrieben.
+Anschliessend wird ein BufferedWriter mit einem FileWriter verwendet, um den String als neues File zu schreiben. Dabei wird zuerst ein neues File erstellt, dann der Stringbuilder zu einem String konvertiert und den String dann in das File geschrieben.
  
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/u.png)
 
