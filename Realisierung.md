@@ -2,6 +2,7 @@
 In der Klasse Game.java befindet sich die gesamte Logik des Spieles.
 Zuerst werden die Variablen initialisiert. Es ist anzumerken, dass der boolean pauseRunningThread dazu verwendet wird, den Thread anzuhalten, ohne ihn abrechen zu müssen.
 Width und Height definieren die Zeilen und Spalten für die Zellen.
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/a.png)
  
 ## Thread
 Dann wird die Variable runnerThread  wird dann als neuer Thread ausgeführt. Der Thread läuft solange, bis die Standardfunktion isInterrupted() true ausgibt und der Thread nicht angehalten wird.
