@@ -10,7 +10,7 @@ Java minimum 1.8
 * Right-click on Main / Run OR Add Run Config for Main
 
 ### Execute
-[Download](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/runnable/gameOfLife.jar) and double-click to execute
+[Download](https://github.com/Fronz-Tec/gameOfLife/raw/master/src/ch/bbw/runnable/gameOfLife.jar) and double-click to execute
 
 In cmd use "java -jar gameOfLife.jar" in your repository.
 
