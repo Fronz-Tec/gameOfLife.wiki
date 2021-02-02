@@ -2,4 +2,4 @@ Das Programm war zuerst geplant, eine Konsolenanwendung mit Java zu werden, doch
 
 ![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/x.png)
 
-![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/y.png)
+![](https://github.com/Fronz-Tec/gameOfLife/blob/master/src/ch/bbw/img/y.jpg)
