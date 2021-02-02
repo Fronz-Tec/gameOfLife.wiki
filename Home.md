@@ -14,8 +14,6 @@ Java minimum 1.8
 
 In cmd use "java -jar gameOfLife.jar" in your repository.
 
-## Deployment
-
 ## Built With
 * [JavaFX](https://openjfx.io/)
 
@@ -24,8 +22,6 @@ In cmd use "java -jar gameOfLife.jar" in your repository.
 
 ## Authors
 * Kevin A. Fronzeck
-
-## Versioning
 
 ## License
 
